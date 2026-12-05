@@ -1,0 +1,6 @@
+{
+  "name": "Business Growth Engine",
+  "description": "Offline-First Nigerian Market Intelligence, Business Problem Discovery and Customer Acquisition Application",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
